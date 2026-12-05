@@ -1,13 +1,13 @@
 {
   "name": "azure-devops-agent",
-  "version": "5.283.0",
+  "version": "5.283.1",
   "download_arch": {
     "amd64": "x64",
     "arm64": "arm64"
   },
   "sha256": {
-    "amd64": "2316fd12fb8743a72a6ff68e5bf5a1b28dec7e155806818196c18900c05c4e03",
-    "arm64": "dcefb99c2f2e6dfa55f6ac4efecf26698dc56d16d9997dbc08571793872baf0d"
+    "amd64": "146d6e202e17fcc8aa554f32d22c6ffffadf669ad608bf538c82c6943f44c5d9",
+    "arm64": "7fdb2c4eaf9cdde15c095b343656c7409575e9feff44564e7110e179a88302f8"
   },
   "download_url": "https://download.agent.dev.azure.com/agent/{version}/vsts-agent-linux-{arch}-{version}.tar.gz"
 }
