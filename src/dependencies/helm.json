@@ -1,6 +1,6 @@
 {
   "name": "helm",
-  "version": "4.3.2",
+  "version": "4.3.3",
   "sha256": {
     "amd64": "d1c0278d46beab79582d7e50f5b3dc206944ba8e577cde618513fd07daa53983",
     "arm64": "df31cb61680ef728f82c770e5280dd565617bee6b039d37e85c677288be4bbb0"
