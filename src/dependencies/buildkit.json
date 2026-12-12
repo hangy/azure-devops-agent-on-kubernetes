@@ -2,8 +2,8 @@
   "name": "buildkit",
   "version": "0.35.2",
   "sha256": {
-    "amd64": "b248c2b91698aafef11818fe8b681dc5e341581f7d5676709ff45ca1f29b0408",
-    "arm64": "46c7d1799250bd8b31266ed718715ab9d3464bad0455d5bfbe48e2eeb92ca965"
+    "amd64": "4c4f173e211d644cc02b04f6af5701d570888edcc28509e2b2835fa1cff49b67",
+    "arm64": "57def7822b3159b49843bcce41adde80f5622d0f28352acd5779a082b6ab9eb1"
   },
   "download_url": "https://github.com/moby/buildkit/releases/download/v{version}/buildkit-v{version}.linux-{arch}.tar.gz"
 }
