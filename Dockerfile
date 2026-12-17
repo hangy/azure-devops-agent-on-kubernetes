@@ -4,14 +4,14 @@ ARG ARG_UBUNTU_BASE_IMAGE_TAG="24.04"
 # Pinned manifest-list digest of the base image above (covers amd64/arm64).
 # Kept current by the Ubuntu base refresh workflow; Renovate handles tag upgrades.
 # Look up the current digest with: docker buildx imagetools inspect ubuntu:24.04
-ARG ARG_UBUNTU_BASE_IMAGE_DIGEST="sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391"
+ARG ARG_UBUNTU_BASE_IMAGE_DIGEST="sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18"
 # Pinned point-in-time view of the Ubuntu archive, UTC (YYYYMMDDTHHMMSSZ).
 # Every apt operation against the Ubuntu archive resolves as of this timestamp,
 # so builds are reproducible and the exact package set stays traceable.
 # Bump regularly to pull in security updates; a scheduled workflow proposes the
 # bump when package indexes change (checked every six hours, or on demand).
 # Must be >= the noble release date.
-ARG ARG_UBUNTU_SNAPSHOT="20261215T140829Z"
+ARG ARG_UBUNTU_SNAPSHOT="20261217T132445Z"
 
 FROM ${ARG_UBUNTU_BASE_IMAGE}:${ARG_UBUNTU_BASE_IMAGE_TAG}@${ARG_UBUNTU_BASE_IMAGE_DIGEST} AS base
 WORKDIR /azp
