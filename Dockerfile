@@ -11,7 +11,7 @@ ARG ARG_UBUNTU_BASE_IMAGE_DIGEST="sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0
 # Bump regularly to pull in security updates; a scheduled workflow proposes the
 # bump when package indexes change (checked every six hours, or on demand).
 # Must be >= the noble release date.
-ARG ARG_UBUNTU_SNAPSHOT="20261216T211252Z"
+ARG ARG_UBUNTU_SNAPSHOT="20261217T060510Z"
 
 FROM ${ARG_UBUNTU_BASE_IMAGE}:${ARG_UBUNTU_BASE_IMAGE_TAG}@${ARG_UBUNTU_BASE_IMAGE_DIGEST} AS base
 WORKDIR /azp
